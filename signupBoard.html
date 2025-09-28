@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup with Dashboard</title>
+  <link rel="stylesheet" href="designate.css">
+</head>
+<body>
+  <h1>Signup</h1>
+  <form id="signupForm">
+    <label>Username</label>
+    <input id="username" required>
+    <div class="error" id="usernameError"></div>
+
+    <label>Email</label>
+    <input id="email" required>
+    <div class="error" id="emailError"></div>
+
+    <label>Password</label>
+    <input id="password" type="password" required>
+    <div class="error" id="passwordError"></div>
+
+    <button type="submit">Signup</button>
+    <div id="formMessage"></div>
+  </form>
+
+  <h2>Dashboard</h2>
+  <table id="usersTable">
+    <thead>
+      <tr>
+        <th>Username</th><th>Email</th><th>Password (hashed)</th><th>Action</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="project.js"></script>
+</body>
+</html>
